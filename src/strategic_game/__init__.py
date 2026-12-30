@@ -1,0 +1,1 @@
+"""Strategic game modelling and equilibrium computation."""

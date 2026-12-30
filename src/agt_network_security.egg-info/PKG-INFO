@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: agt-network-security
+Version: 0.1.0
+Summary: Strategic game-theoretic analysis of the Network Security Set problem
+Requires-Python: >=3.10
